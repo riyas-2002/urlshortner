@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36616.10 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "urlshortner.client", "urlshortner.client\urlshortner.client.csproj", "{DFF5625E-26D7-4585-BD85-10CB37160D40}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "urlshortner.redirect", "urlshortner.redirect\urlshortner.redirect.csproj", "{FAB7E20C-DA9C-4548-BC32-4462A2B864ED}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "urlshortner.data", "urlshortner.data\urlshortner.data.csproj", "{C7347743-768E-4E9B-8599-6C1E4D0B054B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DFF5625E-26D7-4585-BD85-10CB37160D40}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DFF5625E-26D7-4585-BD85-10CB37160D40}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DFF5625E-26D7-4585-BD85-10CB37160D40}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DFF5625E-26D7-4585-BD85-10CB37160D40}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FAB7E20C-DA9C-4548-BC32-4462A2B864ED}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FAB7E20C-DA9C-4548-BC32-4462A2B864ED}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FAB7E20C-DA9C-4548-BC32-4462A2B864ED}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FAB7E20C-DA9C-4548-BC32-4462A2B864ED}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C7347743-768E-4E9B-8599-6C1E4D0B054B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C7347743-768E-4E9B-8599-6C1E4D0B054B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C7347743-768E-4E9B-8599-6C1E4D0B054B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C7347743-768E-4E9B-8599-6C1E4D0B054B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F48E6B7B-CB69-4BDB-929C-26D64F32C26F}
+	EndGlobalSection
+EndGlobal

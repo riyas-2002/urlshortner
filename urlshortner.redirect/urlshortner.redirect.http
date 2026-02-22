@@ -1,0 +1,6 @@
+@urlshortner.redirect_HostAddress = http://localhost:5004
+
+GET {{urlshortner.redirect_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
